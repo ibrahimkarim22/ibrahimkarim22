@@ -7,15 +7,6 @@ Hi there, I'm Ibrahim Karim! 👋  Currently working on releasing Bard to the Pl
 Contributions ;)
 ## ![Contribution Grid](https://ghchart.rshah.org/ibrahimkarim22)
 
-## ![GitHub Streak](https://streak-stats.demolab.com?user=ibrahimkarim22&theme=tokyonight&hide_border=true)
-
-
-## 📊 GitHufb Stats</br>
-*🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆*🏆*🏆*🏆*🏆*🏆*🏆*🏆*🏆*🏆🏆🏆🏆🏆🏆🏆*🏆*🏆*🏆*🏆*🏆*🏆*🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆**🏆*🏆 </br> 
-![trophy](https://github-profile-trophy.vercel.app/?username=ibrahimkarim22&theme=darkhub&no-frame=true&no-bg=true&margin-w=15&margin-h=15)</br>
-
-##
-
 ## 🚀 Featured Dev Projects
 
 [**My Portfolio Web App (React) Repo**](https://github.com/ibrahimkarim22/ibrahim-karim-portfolio) </br>
