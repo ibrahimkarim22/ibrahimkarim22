@@ -1,11 +1,12 @@
 ![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/GHBanner22.jpg)
-##
-##
+
 Hi there, I'm Ibrahim Karim! 👋  Currently working on releasing Bard to the Play Store.
+
 ---
-##
-Contributions ;)
-## ![Contribution Grid](https://ghchart.rshah.org/ibrahimkarim22)
+
+## Contributions ;)
+
+<img src="https://ghchart.xqsit94.in/ibrahimkarim22" alt="GitHub Contribution Calendar" width="100%" />
 
 ## 🚀 Featured Dev Projects
 
@@ -18,7 +19,7 @@ Contributions ;)
   ![SCSS](https://img.shields.io/badge/-SCSS-CC6699?logo=sass&logoColor=fff)
   ![Blender](https://img.shields.io/badge/-Blender-F5792A?logo=blender&logoColor=fff)
   ![React Three Fiber](https://img.shields.io/badge/-React%20Three%20Fiber-000000?logo=threedotjs&logoColor=fff) </br>
-  ![Banner](https://github.com/ibrahimkarim22/ibrahimkarim22/blob/main/portfolioBanner.png)
+  ![Interactive Portfolio Demo](./portfolio-readme.gif)
 - I created this portfolio using React. It showcases all the projects I will list below. It also features a 3D Portfolio I created using Blender and integrated into the App using React Three Fiber.
   
 ---
@@ -51,7 +52,7 @@ Contributions ;)
   ![Redux](https://img.shields.io/badge/-Redux-764ABC?logo=redux&logoColor=fff)
   ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=fff)
   ![SCSS](https://img.shields.io/badge/-SCSS-CC6699?logo=sass&logoColor=fff) </br>
-![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/krispyBanner.png)
+![Krispy Demo](./krispy-readme.gif)
 - Built a React-based streaming platform for public domain movies, live TV, and global feeds, integrating REST APIs for smooth media integration and reduced load times, providing fast, accessible streaming across all devices.
 
 ---
@@ -99,13 +100,13 @@ Contributions ;)
 *Everything is drawn and animated by hand using my laptop, a Wacom tablet, and Toon Boom Harmony*
 
 ### Jared Goff! Jared Goff!
-![Watch Now!](https://www.youtube.com/watch?v=IjWjixy8xQY)
+[Watch Now!](https://www.youtube.com/watch?v=IjWjixy8xQY)
 ![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/goffBanner.jpg)
 *Surreal fan tribute animation*  
 
 ---
 ### Kitty on the Judge Judy  
-![Kitty on the Judge Judy](https://www.youtube.com/watch?v=wLnJo1LrhgY)
+[Kitty on the Judge Judy](https://www.youtube.com/watch?v=wLnJo1LrhgY)
 ![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/judyBanner.jpg)
 *Magical parody animation*  
 
