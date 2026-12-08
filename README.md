@@ -1,11 +1,3 @@
-![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/GHBanner22.jpg)
-
-Hi there, I'm Ibrahim Karim! 👋  Currently working on releasing Bard to the Play Store.
-
----
-
-## Contributions ;)
-
 <img src="https://ghchart.xqsit94.in/ibrahimkarim22" alt="GitHub Contribution Calendar" width="100%" />
 
 ## 🚀 Featured Dev Projects
