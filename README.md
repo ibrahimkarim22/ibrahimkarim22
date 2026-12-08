@@ -1,4 +1,17 @@
-<img src="https://ghchart.xqsit94.in/ibrahimkarim22" alt="GitHub Contribution Calendar" width="100%" />
+<img
+  src="https://ghchart.xqsit94.in/ibrahimkarim22"
+  alt="GitHub Contribution Calendar"
+  width="100%"
+/>
+
+<p align="center">
+  View contributions by year:
+  <a href="https://github.com/ibrahimkarim22?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">2026</a>
+  ·
+  <a href="https://github.com/ibrahimkarim22?tab=overview&amp;from=2025-01-01&amp;to=2025-12-31">2025</a>
+  ·
+  <a href="https://github.com/ibrahimkarim22?tab=overview&amp;from=2024-01-01&amp;to=2024-12-31">2024</a>
+</p>
 
 ## 🚀 Featured Dev Projects
 
