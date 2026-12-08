@@ -24,6 +24,19 @@ Hi there, I'm Ibrahim Karim! 👋  Currently working on releasing Bard to the Pl
   
 ---
 
+[**Tuh Doo (React) Repo**](https://github.com/ibrahimkarim22/kanbanboard)</br>
+[**View in Portfolio**](https://ibrahimkarim-34158.web.app/projects/kanban)</br>
+[**Try Tuh Doo**](https://kanbanboardtodolist.web.app/)</br>
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=000)
+  ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=000) 
+  ![SCSS](https://img.shields.io/badge/-SCSS-CC6699?logo=sass&logoColor=fff)
+  ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=000)
+  ![Firestore](https://img.shields.io/badge/-Firestore-FFCA28?logo=firebase&logoColor=000) </br>
+![App Showcase](./tuh-doo-github-showcase.gif)
+- Using React I created a Kanban Style Todo List Draggable tasks with state persistence mainly using Props and state managment. I also have the option for the users to create an account to save their progress in firestore database giving the ability for users to access their to do list from any device.
+
+---
+
 [**HeyYou (React Native) Repo**](https://github.com/ibrahim-karim-22/fullStackPortfolioProject) </br>
 [**View in Portfolio**](https://ibrahimkarim-34158.web.app/projects/heeyyou) </br>
 [**Request APK**](https://drive.google.com/file/d/1qS72H4LG1BF-wKSWfJiPhMNqGe5kkRZ_/view?usp=drive_link) </br> 
@@ -69,19 +82,6 @@ Hi there, I'm Ibrahim Karim! 👋  Currently working on releasing Bard to the Pl
 ![Bard App Showcase](./bard-showcase.gif)
 - Developed an interactive learning platform for Shakespeare’s works in React Native, using the MIT Shakespeare API for full plays texts and the Folger Shakespeare Library API for synopses, character lists, and images. 
 - Awarded the Front-End Honors Award for building a free mobile app that offers all 36 Shakespeare plays, using official APIs to provide authentic texts, interactive quizzes, badges, and completion certificates to make learning engaging and enjoyable. 
-
----
-
-[**Tuh Doo (React) Repo**](https://github.com/ibrahimkarim22/kanbanboard)</br>
-[**View in Portfolio**](https://ibrahimkarim-34158.web.app/projects/kanban)</br>
-[**Try Tuh Doo**](https://kanbanboardtodolist.web.app/)</br>
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=000)
-  ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=000) 
-  ![SCSS](https://img.shields.io/badge/-SCSS-CC6699?logo=sass&logoColor=fff)
-  ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=000)
-  ![Firestore](https://img.shields.io/badge/-Firestore-FFCA28?logo=firebase&logoColor=000) </br>
-![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/tuhDooBanner.png)
-- Using React I created a Kanban Style Todo List Draggable tasks with state persistence mainly using Props and state managment. I also have the option for the users to create an account to save their progress in firestore database giving the ability for users to access their to do list from any device.
 
 ---
 
