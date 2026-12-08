@@ -96,6 +96,16 @@ Hi there, I'm Ibrahim Karim! 👋  Currently working on releasing Bard to the Pl
 
 ---
 
+
+## 🎨 3D Animation Projects
+
+### 3D Profile
+[**Visit my 3D Profile**](https://ibrahimkarim-34158.web.app/threeDeeResume)</br>
+*Modeled and animated in Blender*
+![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/3DProfileBanner.jpg)
+
+---
+
 ## 🎨 2D Animation Projects
 *Everything is drawn and animated by hand using my laptop, a Wacom tablet, and Toon Boom Harmony*
 
@@ -110,15 +120,6 @@ Hi there, I'm Ibrahim Karim! 👋  Currently working on releasing Bard to the Pl
 ![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/judyBanner.jpg)
 *Magical parody animation*  
 
-
----
-
-## 🎨 3D Animation Projects
-
-### 3D Profile
-[**Visit my 3D Profile**](https://ibrahimkarim-34158.web.app/threeDeeResume)</br>
-*Modeled and animated in Blender*
-![Banner](https://raw.githubusercontent.com/ibrahimkarim22/ibrahimkarim22/refs/heads/main/3DProfileBanner.jpg)
 
 ---
 
